@@ -5,13 +5,13 @@ import UserCard from "@/components/UserInfo";
 import UserDisplay from "@/components/UserInfo";
 
 export default async function Home() {
-  const session = await auth();
+  const session = await auth();  // Gets the signed-in user's session
 
   return (
     <Main>
       <Card>
-        {session && session.user? (
-          <UserDisplay user = {session.user}
+        {session && session.user? (   // show user info if signed in, otherwise the sign-in screen 
+          <UserDisplay user = {session.user} 
           />
         ) : (
           <SignIn />
