@@ -10,7 +10,7 @@ export default async function Home() {
   return (
     <Main>
       <Card>
-        {session?.user ? (
+        {session && session.user? (
           <UserDisplay
             name={session.user.name}
             email={session.user.email}
