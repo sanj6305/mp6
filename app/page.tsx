@@ -11,10 +11,7 @@ export default async function Home() {
     <Main>
       <Card>
         {session && session.user? (
-          <UserDisplay
-            name={session.user.name}
-            email={session.user.email}
-            image={session.user.image}
+          <UserDisplay user = {session.user}
           />
         ) : (
           <SignIn />
