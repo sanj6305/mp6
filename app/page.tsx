@@ -2,6 +2,7 @@ import { auth } from "@/auth";
 import { Main, Card } from "@/components/styling";
 import SignIn from "@/components/SignIn";
 import UserCard from "@/components/UserInfo";
+import UserDisplay from "@/components/UserInfo";
 
 export default async function Home() {
   const session = await auth();
@@ -10,7 +11,7 @@ export default async function Home() {
     <Main>
       <Card>
         {session?.user ? (
-          <UserCard
+          <UserDisplay
             name={session.user.name}
             email={session.user.email}
             image={session.user.image}

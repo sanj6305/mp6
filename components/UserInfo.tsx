@@ -1,12 +1,12 @@
 import { Avatar, Button } from "./styling";
 
-type UserCardProps = {
+type UserDetails = {
   name?: string | null;
   email?: string | null;
   image?: string | null;
 };
 
-export default function UserCard({ name, email, image }: UserCardProps) {
+export default function UserDisplay({ name, email, image }: UserDetails) {
   return (
     <>
       <Avatar src={image ?? ""} alt="Profile picture" />
